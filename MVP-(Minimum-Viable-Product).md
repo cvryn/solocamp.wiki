@@ -10,7 +10,7 @@ The user is an artist and as an artist, we can post our own music for other arti
 * User password is protected by a hashed password
 
 
-## 2. Albums
+## 2. Products - Albums
 * Users should be able to view all albums.
 * Users should be able to create a Albums.
 1. * Upon logging in, the user can create a listing for their album as a Albums
