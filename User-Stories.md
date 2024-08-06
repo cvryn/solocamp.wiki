@@ -13,11 +13,11 @@
   - I want the platform to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill fields I entered valid data into.
 
 ### Log In
-**As a registered and unauthorized user, I want to be able to log in to the platform via a log-in form.**
+**As a registered and unauthorized user (not logged in user), I want to be able to log in to the platform via a log-in form.**
 
 - As a registered user on the `/login` page:
   - I want to be able to enter my email and password.
-  - I want the platform to log me in upon successful completion of the log-in form.
+  - I want the platform to log me in upon successful completion of the log-in form and redirect me to the home page.
 
 - As a registered user entering invalid data on the log-in form:
   - I want the platform to inform me of the validations I failed to pass and repopulate the form with my valid entries (except my password) so that I can try again without needing to refill forms I entered valid data into.
