@@ -5,4 +5,4 @@ Our database schema:
 
 Table Definitions:
 
-<img width="410" alt="table-definitions" src="https://github.com/user-attachments/assets/1f67cd66-2b0e-4870-bf26-3b73a66c134e">
+<img width="410" alt="table-definitions" src="https://github.com/user-attachments/assets/ee36e253-f52d-4f5c-9990-881a55282dcf">
